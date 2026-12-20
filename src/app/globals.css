@@ -144,7 +144,8 @@
     transform 360ms ease-out;
 }
 
-/* Hero: one pulse travels screen → API → data on load, then stops. */
+/* Hero: a pulse travels screen → API → data, rests, then repeats.
+   Both dots share one 3.5s cycle so they stay in step. */
 .pulse {
   position: absolute;
   width: 8px;
@@ -156,11 +157,11 @@
 
 @media (prefers-reduced-motion: no-preference) {
   .pulse-x {
-    animation: pulse-x 700ms 700ms ease-in-out both;
+    animation: pulse-x 3.5s 700ms ease-in-out infinite both;
   }
 
   .pulse-y {
-    animation: pulse-y 800ms 1500ms ease-in-out both;
+    animation: pulse-y 3.5s 700ms ease-in-out infinite both;
   }
 }
 
@@ -169,10 +170,11 @@
     transform: translateX(0);
     opacity: 0;
   }
-  15%,
-  85% {
+  3%,
+  17% {
     opacity: 1;
   }
+  20%,
   100% {
     transform: translateX(var(--travel));
     opacity: 0;
@@ -180,14 +182,16 @@
 }
 
 @keyframes pulse-y {
-  0% {
+  0%,
+  23% {
     transform: translateY(0);
     opacity: 0;
   }
-  15%,
-  85% {
+  26%,
+  43% {
     opacity: 1;
   }
+  46%,
   100% {
     transform: translateY(var(--travel));
     opacity: 0;
