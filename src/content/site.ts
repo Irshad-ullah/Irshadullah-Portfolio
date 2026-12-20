@@ -31,7 +31,7 @@ export const site = {
 
 export const about = {
   paragraphs: [
-    "I'm a Software Engineer and ML enthusiast graduated from COMSATS University Islamabad. I like working across a whole product: the screens people use, the APIs behind them, the database, and the tests that keep it working.",
+    "I'm a Software Engineer and ML enthusiast graduating from COMSATS University Islamabad in Spring 2027. I like working across a whole product: the screens people use, the APIs behind them, the database, and the tests that keep it working.",
     "My projects include a Flutter movie app with its own recommendation service, a real-time chat system tested through a Jenkins pipeline, and an AI career guidance platform built with two teammates. I'm most interested in mobile and full-stack development, and in using AI where it solves a real problem.",
   ],
   education: {

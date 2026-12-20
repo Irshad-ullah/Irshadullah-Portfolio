@@ -1,18 +1,55 @@
 # Irshad Ullah: portfolio
 
-A static portfolio site built with Next.js (App Router), TypeScript and Tailwind CSS. It has no backend or database.
+My portfolio site: four projects, each with a case study showing how it is built, from the screen down to the database. It is a static site with no backend or database of its own.
+
+## Projects on the site
+
+| Project | What it is |
+|---|---|
+| [Muqayyim](https://github.com/Irshad-ullah/Muqayyim) | An AI career platform that turns a CV into a skills profile, matches it to IT roles, verifies skills with quizzes, and runs adaptive mock interviews. Final year project, team of three. |
+| [MovieApp](https://github.com/Irshad-ullah/MovieApp) | A Flutter movie app that recommends what to watch from the ratings you give. |
+| [RealChat](https://github.com/Irshad-ullah/Realtime-chat) | A real-time chat system where people in the same business can message each other instantly. |
+| [MealCatalogue](https://github.com/Irshad-ullah/MealCatalogue) | A React Native app for browsing meals by category, with ingredients, steps and favourites. |
+
+## Built with
+
+- Next.js 16 (App Router) and React 19
+- TypeScript in strict mode
+- Tailwind CSS 4
+- Lucide icons
+
+The site has light and dark themes, works on phones and desktops, and generates its own share images.
 
 ## Run the site
 
 You need Node.js 20.9 or newer.
 
 ```bash
+git clone https://github.com/Irshad-ullah/Irshadullah-Portfolio.git
+cd Irshadullah-Portfolio
 npm install
 npm run dev        # development, http://localhost:3000
+```
+
+Other commands:
+
+```bash
 npm run build      # production build
 npm start          # serve the production build
 npm run lint       # lint
 npm run typecheck  # type check
+```
+
+## Project structure
+
+```
+src/app/         pages, share images, sitemap and global styles
+src/components/  page sections and interface parts
+src/content/     all the text: profile, projects and skills
+src/hooks/       scroll reveal and active menu section
+src/lib/         theme script and share image drawing
+public/          CV, certificate and screenshots
+assets/          fonts for the share images
 ```
 
 ## Edit the content
@@ -45,14 +82,16 @@ Phone screenshots are 1080×2400. Desktop screenshots are about 1900×870.
 
 ## Deploy to Vercel
 
-1. Push this project to a GitHub repository.
-2. In Vercel, choose **Add New > Project** and import the repository.
-3. If the repository contains the parent folder, set **Root Directory** to `site`.
-4. Add an environment variable: `NEXT_PUBLIC_SITE_URL` with your full address, for example `https://your-domain.com`.
-5. Deploy.
+1. In Vercel, choose **Add New > Project** and import this repository. The default settings work.
+2. Add an environment variable: `NEXT_PUBLIC_SITE_URL` with your full address, for example `https://your-domain.com`.
+3. Deploy.
 
 `NEXT_PUBLIC_SITE_URL` sets the canonical links, sitemap and share images. Without it they point to `http://localhost:3000`. It is read at build time, so redeploy after changing it.
 
 ## Share images and icons
 
 Share images are drawn at build time by `src/lib/og-image.tsx`, using the fonts in `assets/`. Brand icon paths in `src/components/brand-paths.ts` come from Simple Icons (CC0).
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/irshad-ullah-a405452a1/) · [GitHub](https://github.com/Irshad-ullah)
