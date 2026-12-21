@@ -122,7 +122,7 @@ export const projects: Project[] = [
       {
         image: muqayyimDashboard,
         caption: "Dashboard",
-        alt: "Muqayyim dashboard showing a confirmed CV and a 78% career readiness score for Full-Stack Developer",
+        alt: "Muqayyim dashboard showing a confirmed CV and a 90% career readiness score for Frontend Developer",
       },
       {
         image: muqayyimMatches,
@@ -132,7 +132,7 @@ export const projects: Project[] = [
       {
         image: muqayyimReadiness,
         caption: "Career readiness score",
-        alt: "Readiness score of 78%, broken down into skill proof, skill match, interview and learning",
+        alt: "Readiness score of 90% for Frontend Developer, broken down into skill proof, skill match, interview and learning",
       },
       {
         image: muqayyimCvBuilder,
@@ -142,17 +142,17 @@ export const projects: Project[] = [
       {
         image: muqayyimQuiz,
         caption: "Skill verification quiz",
-        alt: "Timed Machine Learning quiz on question 10 of 20, with four answer options",
+        alt: "Timed AWS quiz on question 3 of 20, with four answer options",
       },
       {
         image: muqayyimInterview,
         caption: "AI mock interview",
-        alt: "Mock interview chat with technical questions, spoken answers as text, a timer and a small camera view",
+        alt: "Frontend Developer mock interview chat with a follow-up question, the user's answers and a small camera view",
       },
       {
         image: muqayyimLearningPath,
         caption: "Learning path",
-        alt: "Learning path for Software Developers with eight ordered modules, a weekly plan and suggested resources",
+        alt: "Learning path for Full-Stack Developer with four ordered modules, a weekly plan and suggested resources",
       },
       {
         image: muqayyimLogin,

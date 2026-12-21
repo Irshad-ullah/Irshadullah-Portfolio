@@ -78,7 +78,7 @@ Save the new image over the old one in `public/images/`, keeping the same file n
 
 To add a screenshot, put the file in `public/images/`, import it at the top of `projects.ts` and add it to the project's `screenshots` list.
 
-Phone screenshots are 1080×2400. Desktop screenshots are about 1900×870.
+Phone screenshots are 1080×2400. Desktop screenshots are about 1920×1080.
 
 ## Deploy to Vercel
 
